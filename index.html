@@ -254,6 +254,15 @@
     .close__tel { font-size: var(--v-t-lg); }
     .foot__more { display: none; }
   }
+  .workshop-photos { padding: clamp(36px, 7vw, 100px) var(--v-gutter); max-width: 76rem; margin-inline: auto; }
+  .workshop-photos h2 { margin: 0 0 1.25rem; }
+  .workshop-photos__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 3vw, 32px); }
+  .workshop-photos figure { margin: 0; min-width: 0; }
+  .workshop-photos img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  .workshop-photos figcaption { margin-top: .55rem; }
+  .workshop-photos__source { margin-top: 1.25rem; }
+  .workshop-photos__source a { color: inherit; }
+  @media (max-width: 650px) { .workshop-photos__grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -440,6 +449,21 @@
     </section>
 
     <!-- 6 · ДЕЙСТВИЕ: записаться -->
+    <section class="workshop-photos" aria-labelledby="workshop-photos-title">
+      <h2 class="v-display" id="workshop-photos-title">Как выглядит СТО-1</h2>
+      <div class="workshop-photos__grid">
+        <figure>
+          <img src="assets/sto1-maps-0.webp" alt="Вход в СТО-1 с подсвеченной вывеской" width="1200" height="900" loading="lazy" decoding="async">
+          <figcaption>Фасад на Клубной, 59</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/sto1-maps-1.webp" alt="Ремонтный бокс СТО-1 с подъёмниками" width="1200" height="900" loading="lazy" decoding="async">
+          <figcaption>Ремонтный бокс</figcaption>
+        </figure>
+      </div>
+      <p class="workshop-photos__source">Фото из <a href="https://yandex.ru/maps/-/CXT1r4oA" target="_blank" rel="noopener">карточки СТО-1 на Яндекс Картах</a>. Остальные изображения на сайте иллюстрируют услуги.</p>
+    </section>
+
     <section data-v-act="flow" data-v-drift="#101418" id="zapis" aria-label="Записаться">
       <div class="close" data-v-spotlight>
         <div class="close__inner">
